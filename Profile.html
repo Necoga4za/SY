@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('img/p.png');
+            font-family: 'Noto Sans', sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 100px; 
+        }
+
+        nav {
+            float: right;
+            margin: 40px;
+        }
+
+        nav img {
+            width: 120%; 
+            height: auto; 
+        }
+
+        #hi {
+            width: 50%;
+            height: auto; 
+        }
+
+        #main2 {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 130px;
+        }
+
+        #main2 {
+            justify-content: right;
+        }
+
+        #text2 {
+            width: 45%; 
+            width: 400px;
+            height: auto;
+        }
+
+        h3 {
+            color: rgb(185, 34, 34)
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: left;
+        }
+
+        #mainpageimg {
+            position: fixed;
+            top: 260px;
+            left: -180px;
+            animation: rotate_image 40s linear infinite;
+            transform-origin: 50% 50%;
+        }
+
+        @keyframes rotate_image {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <a href="last.html">
+            <h1><img width="100px" height="95px" src="img/logo.png"></h1>
+        </a>
+        <nav>
+            <a href="index.html">
+                <img src="img/bar.png"></a>
+        </nav>
+    </header>
+    <div id="main2">
+        <div id="text2">
+            <img width="100px" height="95px" src="img/logo.png">
+            <ul><b>
+                    <h3><li>Basic Information</li></h3>
+                    <li>name :: Kim Su-Yeon</li>
+                    <li>age :: 20</li>
+                    <li>gender :: female</li>
+                </b></ul>
+
+            <ul><b>
+                    <h3><li>Direct mail</li></h3>
+                    <li>necoa3za@kaywon.kr.ac</li>
+                    <li>Instagram @noeyso0</li>
+                    <li>Blog @tndus2669</li>
+                </b></ul>
+        </div>
+    </div>
+    <div id="mainpageimg">
+        <img src="img/profmainimg.png">
+    </div>
+</body>
+
+</html>

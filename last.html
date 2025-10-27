@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kim-Su-Yeon</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('img/background.png');
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 100px; /* 상하 10px, 좌우 100px 간격 */
+        }
+
+        nav {
+            float: right;
+            margin: 40px;
+        }
+        nav img {
+            width: 120%; /* 이미지를 부모 요소의 120%로 설정 */
+            height: auto; /* 비율 유지 */
+        }
+        #main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            margin-top: 20px; /* 중앙 정렬 후 상단 간격 조절 */
+        }
+
+        #suyeon {
+            width: 80%; /* 부모 컨테이너의 80% 크기로 조절 */
+            height: auto; /* 비율 유지 */
+            margin: auto; /* 가운데 정렬 */
+        }
+
+        #button {
+            margin-top: 25px; /* 버튼과 텍스트 사이 간격 조절 */
+        }
+
+        @keyframes moveSpacebar {
+            0% {
+                top: 20px;
+            }
+            50% {
+                top: 0;
+            }
+            100% {
+                top: 20px;
+            }
+        }
+
+        #spacebar {
+            margin-top: 40px; /* 초기 간격 설정 */
+            position: relative;
+            top: 20px; /* 초기 위치 설정 */
+            animation: moveSpacebar 1s infinite; /* 3초 간격으로 무한 반복되는 애니메이션 설정 */
+            cursor: pointer; /* 커서를 손가락 모양으로 변경 */
+        }
+
+        #spacebar:hover {
+            filter: brightness(70%); /* 이미지의 색상을 검정색으로 변환 */
+            animation: none; /* 마우스 호버 시 애니메이션을 중지 */
+        }
+
+        hr {
+            background: rgb(185, 34, 34);
+            height: 3px;
+            border: 0;
+            width: 100%; /* 가로 폭 100%로 조절 */
+            margin: 15px 0; /* 상하 간격 조절 */
+        }
+
+        #movesub {
+            display: none; /* 초기에 화면에 나타나지 않도록 설정 */
+            padding: 30px;
+        }
+
+        #movesub img {
+            padding-left: 50px;
+        }
+
+        #movesub img:hover {
+            filter: brightness(70%); /* 이미지의 색상을 검정색으로 변환 */
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="last.html">
+        <h1><img width="100px" height="95px" src="img/logo.png"></h1>
+        </a>
+        <nav>
+            <a href="index.html">
+            <img src="img/bar.png"></a>
+        </nav>
+    </header>
+
+    <div id="main">
+        <img src="img/mainpagetext.png" id="suyeon" alt="SuYeon">
+        <img src="img/botton.png" id="button" alt="Button">
+        <img src="img/spacebar.png" id="spacebar" alt="spacebar" onclick="scrollAndRedirect()">
+    </div>
+
+    <div id="movesub">
+        <hr>
+        <img src="img/Kim-Su-Yeon.png" id="Kim-Su-Yeon" alt="Kim-Su-Yeon">
+        <hr>
+        <a href="Profile.html">
+        <img src="img/About Me.png" id="aboutme" alt="About Me"></a>
+        <hr>
+        <a href="palylist.html">
+        <img src="img/Listen to my playlist.png" id="playlist" alt="My Playlist"></a>
+        <hr>
+        <a href="Travel.html">
+        <img src="img/The place I've been to.png" id="place" alt="Travel"></a>
+        <hr>
+        <a href="work.html">
+        <img src="img/My work collection.png" id="workcollection" alt="work collection"></a>
+        <hr>
+        <a href="css.html">
+        <img src="img/The end.png" id="css" alt="CSS"></a>
+        <hr>
+        <a href="index1.html">
+        <img src="img/html.png" id="html" alt="HTML"></a>
+        <hr>
+    </div>
+    <script>
+        // 스페이스 바를 누를 때 실행되는 함수
+        function scrollAndRedirect() {
+            // 아래로 스크롤하는 모션을 보이기 위해 페이지를 아래로 스크롤
+            window.scrollTo({
+                top: window.innerHeight,
+                behavior: 'smooth'
+            });
+
+            // 1초 뒤에 movesub 영역을 보이도록 변경
+            setTimeout(function () {
+                document.getElementById('movesub').style.display = 'block';
+            }, 1000);
+        }
+    </script>
+
+
+</body>
+
+</html>

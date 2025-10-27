@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('img/background.png');
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 100px;
+        }
+
+        nav {
+            float: right;
+            margin: 40px;
+        }
+
+        nav img {
+            width: 120%;
+            height: auto;
+        }
+
+        #contents {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #mainimg {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 0; /* 이미지 간 간격 없애기 */
+            justify-content: space-evenly;
+            padding: 20px;
+        }
+
+        #mainimg img {
+            width: 100%; /* 이미지 컨테이너 내에서 가득 차도록 설정 */
+            height: auto;
+            transition: opacity 0.3s; /* 호버 효과에 사용할 트랜지션 속성 추가 */
+        }
+
+        #img1:hover {
+            content: url('img/1-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img3:hover {
+            content: url('img/3-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img5:hover {
+            content: url('img/5-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img6:hover {
+            content: url('img/6-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img7:hover {
+            content: url('img/7-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img8:hover {
+            content: url('img/8-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img10:hover {
+            content: url('img/10-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        #img12:hover {
+            content: url('img/12-1.png'); /* 호버 시 보여질 이미지 URL로 변경 */
+        }
+
+        footer{
+            background-color: rgb(186, 81, 81);
+            padding: 15px;
+            text-align: center;
+         }
+
+        footer p{
+            color:rgb(255, 247, 231);
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="last.html">
+        <h1><img width="100px" height="95px" src="img/logo.png"></h1>
+        </a>
+        <nav>
+            <a href="index.html">
+            <img src="img/bar.png"></a>
+        </nav>
+    </header>
+
+    <div id="contents">
+        <img src="img/KIM SUYEON'S 2023 TRAVEL RECORD.png" id="maintext">
+    </div>
+
+    <div id="mainimg">
+        <img src="img/1.png" id="img1">
+        <img src="img/2.png" id="img2">
+        <img src="img/3.png" id="img3">
+        <img src="img/4.png" id="img4">
+        <img src="img/5.png" id="img5">
+        <img src="img/6.png" id="img6">
+        <img src="img/7.png" id="img7">
+        <img src="img/8.png" id="img8">
+        <img src="img/9.png" id="img9">
+        <img src="img/10.png" id="img10">
+        <img src="img/11.png" id="img11">
+        <img src="img/12.png" id="img12">
+    </div>
+
+    <footer>
+        <a href='https://instagram.com/noeyso0?igshid=OGQ5ZDc2ODk2ZA%3D%3D&utm_source=qr' target='_blank'>Instagram</a> |
+        <a href='https://blog.naver.com/tndus2669' target='_blank'>Blog</a>
+    <p>
+        <span>Kim-Su-Yeon</span><br/>
+        <span>2023. Keep your twisted thougts.</span>
+    </p>
+    </footer>
+</body>
+
+</html>

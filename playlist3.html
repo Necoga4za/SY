@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('img/background.png');
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 100px; /* 상하 10px, 좌우 100px 간격 */
+        }
+
+        nav {
+            float: right;
+            margin: 40px;
+        }
+        nav img {
+            width: 120%; /* 이미지를 부모 요소의 120%로 설정 */
+            height: auto; /* 비율 유지 */
+        }
+
+        #song0 {
+            float: left;
+            margin-right: 2rem;
+            filter: drop-shadow(5px 5px 5px #4a4a4a);
+            font-family: 'Noto Sans', sans-serif;
+        }
+
+        #content {
+            display: flex;
+            justify-content: space-evenly;
+            padding: 70px 50px;
+        }
+
+        #main_contents {
+            width: 1000px;
+        }
+
+        h2 {
+            text-align: left;
+        }
+
+        #song1, #song2, #song3, #song4, #song5, #song6 {
+            display: flex;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            box-shadow:2px 3px 5px 0px rgb(111, 111, 111);
+        }
+
+        #song1 img, #song2 img, #song3 img, #song4 img, #song5 img, #song6 img {
+            filter: drop-shadow(2px 2px 2px #7c7c7c);
+        }
+
+        h5 {
+            text-align: left;
+        }
+
+        #side_contents {
+            text-align: left;
+        }
+
+        .song-info {
+            display: flex;
+            align-items: flex-start; /* 텍스트를 부모의 상단에 정렬 */
+            margin-bottom: 10px;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        #christmas {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0px;
+        }
+
+        #text1{
+            padding-left: 7px;
+        }
+
+        footer{
+            background-color: rgb(186, 81, 81);
+            padding: 15px;
+            text-align: center;
+         }
+
+        footer p{
+            color:rgb(255, 247, 231);
+        }
+
+        p{
+            font-size: 9pt;
+        }
+
+        #song6:hover, #song1:hover, #song2:hover, #song3:hover, #song4:hover,#song5:hover {
+            background-color: #c9bfaa;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="last.html">
+        <h1><img width="100px" height="95px" src="img/logo.png"></h1>
+        </a>
+        <nav>
+            <a href="index.html">
+            <img src="img/bar.png"></a>
+        </nav>
+    </header>
+    
+    <div id="christmas">
+    <img src="img/cristmas.png" id="christmas" alt="christmas special carol"></div>
+
+    <div id="content">
+        <div id="main_contents">
+            <img width="400px" height="400px" src="img/두사랑.jpg" id="song0">
+            <h2>두사랑 :: 다비치(feat.매드클라운)</h2>
+            <hr>
+            <p>
+                미쳤다고 하겠지 내 지금 사랑이<br>
+                어떤 건지 듣는 사람들은<br>
+                사랑이란 반드시 한 사람과 하는<br>
+                거라면서 나를 욕하겠지<br>
+                하지만 난 한 사람을 가볍게<br>
+                사랑하지 않아 이해 못하겠지<br>
+                두 사람을 미친 듯이 온 마음 다<br>
+                바쳐서 사랑해<br>
+                나도 내 맘을 모르겠어<br>
+                내 두사랑은 한 사랑보다 깊어<br>
+                난 두 사람 중 한 사람도 곁에서<br>
+                보낼 수 없는데 이러면 안 되는데<br>
+                누구에게도 털어 놀 수 없어<br>
+                없어 정말이야<br>
+                나 두 사람을 사랑해 목숨 바쳐<br>
+                <hr>
+            <audio src="mp3/Geeks (긱스) & Soyou (소유 of SISTAR) - Officially Missing You, Too.mp3" controls></audio>
+        </div>
+
+        <div id="side_contents">
+            <ul>
+                <li id="song1">
+                    <a href="palylist.html">
+                    <img width="60px" height="60px" src="img/officially missing you.jpg">
+                    <div id="text1"><b>Officially missing you, too</b><br> 긱스 & 소유</a></div>
+                </li>
+                <li id="song6">
+                    <a href="playlist1.html">
+                    <img width="60px" height="60px" src="img/y.jpg">
+                    <div id="text1"><b>Y (Please Tell Me Why)</b><br> 프리스타일</a></div>
+                </li>
+                <li id="song2">
+                    <a href="playlist2.html">
+                    <img width="60px" height="60px" src="img/aeao.webp">
+                    <div id="text1"><b>AEAO</b><br> 다이나믹듀오</a></div>
+                </li>
+                <li id="song3">
+                    <a href="playlist3.html">
+                    <img width="60px" height="60px" src="img/두사랑.jpg">
+                    <div id="text1"><b>두 사랑</b><br> 다비치(feat.매드클라운)</a></div>
+                </li>
+                <li id="song4">
+                    <a href="playlist4.html">
+                    <img width="60px" height="60px" src="img/비가오네.jfif">
+                    <div id="text1"><b>비가 오네</b><br> 긱스</a></div>
+                </li>
+                <li id="song5">
+                    <a href="playlist5.html">
+                    <img width="60px" height="60px" src="img/그땐그땐그땐.jpg">
+                    <div id="text1"><b>그땐 그땐 그땐 </b><br> 슈프림팀</a></div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <a href='https://instagram.com/noeyso0?igshid=OGQ5ZDc2ODk2ZA%3D%3D&utm_source=qr' target='_blank'>Instagram</a> |
+        <a href='https://blog.naver.com/tndus2669' target='_blank'>Blog</a>
+    <p>
+        <span>Kim-Su-Yeon</span><br/>
+        <span>2023. Keep your twisted thougts.</span>
+    </p>
+    </footer>
+
+</body>
+
+</html>

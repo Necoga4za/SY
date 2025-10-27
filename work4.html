@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Work4</title>
+        <style>
+            body {
+            margin: 0;
+            padding: 0;
+            background-image: url('img/background.png');
+            }
+
+            header {
+                display: flex;
+                justify-content: space-between;
+                padding: 10px 100px; /* 상하 10px, 좌우 100px 간격 */
+            }
+
+            nav {
+                float: right;
+                margin: 40px;
+            }
+            nav img {
+                width: 120%; /* 이미지를 부모 요소의 120%로 설정 */
+                height: auto; /* 비율 유지 */
+            }
+            a {
+                text-decoration: none; /*얘가 링크 밑줄 없애주는 */
+            }
+
+            li{
+                list-style: none;
+                padding: 2px 70px;
+            }
+           #contents{
+            width: 1140px;
+            margin: 0 auto;
+            }
+            h1 {
+            /* 수평 중앙 정렬하기 */
+            text-align: center;
+            font-size: ;
+            font-family: ;
+            }
+            #sub_menu {
+            display: flex;
+            flex-direction: row; /* 가로 정렬을 위해 flex-direction을 row로 설정 */
+            margin-right: 20px;
+            }
+
+            #sub_menu ul {
+            list-style: none;
+            font-size: 14px;
+            display: flex; /* 추가: 가로 정렬을 위해 flex로 설정 */
+            }
+
+            #sub_menu li {
+            border-bottom: dotted 1px #cccccc;
+            padding: 10px;
+            border-right: solid 1px gray;
+            margin-right: 10px; /* 추가: 각 메뉴 간의 간격을 주기 위해 margin-right 설정 */
+            }
+
+            #main_contents {
+                width: 100%;
+                margin-top: 20px;
+            }
+
+            #main_contents img {
+                width: 100%;
+                height: auto;
+            }
+
+            .clearfix::after {
+                content: '';
+                display: table;
+                clear: both;
+            }
+
+            .works img {
+            display: block;
+            margin: 0 auto;
+            width: 45%;
+            height: auto;
+            }
+
+            footer{
+            background-color: rgb(186, 81, 81);
+            padding: 15px;
+            text-align: center;
+         }
+
+        footer p{
+            color:rgb(255, 247, 231);
+        }
+           </style>
+
+    </head>
+
+    <body>
+        <header>
+            <a href="last.html">
+            <h1><img width="100px" height="95px" src="img/logo.png"></h1>
+            </a>
+            <nav>
+                <a href="index.html">
+                <img src="img/bar.png"></a>
+            </nav>
+        </header>
+
+         <section id="contents" class="clearfix">
+            <div class="works">
+                <img src="img/My Work Collection text.png">
+            </div>
+             <nav id="sub_menu">
+                 <ul>
+                    <a href="work.html"><li><b>Layout1</b></li></a>
+                     <a href="work2.html"><li><b>Layout2</b></li></a>
+                     <a href="work3.html"><li><b>Layout3</b></li></a>
+                     <a href="work4.html"><li><b>Middle</b></li></a>
+                 </ul>
+             </nav>
+     
+             <div id="main_contents">
+                <a href="middle/sub.html">
+                 <img src="img/middle.JPG"></a>
+             </div>
+         </section>
+
+         <footer>
+            <a href='https://instagram.com/noeyso0?igshid=OGQ5ZDc2ODk2ZA%3D%3D&utm_source=qr' target='_blank'>Instagram</a> |
+            <a href='https://blog.naver.com/tndus2669' target='_blank'>Blog</a>
+        <p>
+            <span>Kim-Su-Yeon</span><br/>
+            <span>2023. Keep your twisted thougts.</span>
+        </p>
+        </footer>
+
+    </body>
+
+</html>
